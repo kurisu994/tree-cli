@@ -29,3 +29,22 @@
 ## 安全与配置提示
 
 不要提交 `target/`、本机 IDE 状态或包含绝对路径的临时文件。修改依赖时同时提交 `Cargo.toml` 与 `Cargo.lock`，并留意 CI 的 `security_audit`。
+
+## 项目记忆（memory-bank）
+
+动手改代码前先读 [`memory-bank/README.md`](memory-bank/README.md)，它是项目长期记忆的入口。
+
+四层结构与写入规则：
+
+- **共识层**（`00-project.md`、`1X-*.md`）：项目定位与分领域编码约定，改写走 PR review，冲突必须人工对齐
+- **任务层**（`active/<branch>.md`）：当前分支在做什么、验收标准，随手改
+- **个人层**（`journal/<dev>.md`）：会话日志，**只追加、禁改历史、段尾留空行**（配了 `merge=union` 自动合并）
+- **归档层**（`archive/YYYY-MM/`）：已完成任务的决策记录，写完不再动
+
+`1X-*.md` 在 frontmatter 里声明 `paths`，配合 `.claude/hooks/inject-memory-bank.py`
+按代码路径自动注入；在 Pi / Grok / Cursor 等不支持 hook 的环境下，请按
+`memory-bank/README.md` 的路径映射表人工查阅。
+
+**不要把自动生成的汇总表写进 memory-bank**——派生数据必然冲突且冲突没有信息量。
+
+`00-project.md` 的「已知文档偏差」一节记录了 `README.md` / `CLAUDE.md` 与代码不一致之处，**以代码为准**。
