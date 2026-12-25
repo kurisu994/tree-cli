@@ -12,7 +12,7 @@
 | Rust edition | 2024 | `Cargo.toml` |
 | 二进制目标 | `tree-cli` → `src/main.rs` | `Cargo.toml` |
 | 库目标 | `tree_cli` → `src/lib.rs` | `Cargo.toml` |
-| 许可证 | MIT | `LICENSE` |
+| 许可证 | MIT + NO CLAUDE License (MITNC-1.0) | `LICENSE` |
 | 仓库 | `github.com/kurisu994/tree-cli` | `Cargo.toml` |
 | 已发布 tag | `v0.1.0`（另有未发布变更） | `git tag` / `CHANGELOG.md` |
 

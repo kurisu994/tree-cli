@@ -16,6 +16,7 @@
 - 终端输出从 `term` crate 迁移到 `anstyle` + `anstream`。
 - 颜色决策统一交由 `anstream::AutoStream` 按 `ColorChoice` 处理（综合是否 TTY 以及 `NO_COLOR`/`CLICOLOR` 等环境变量），移除内部 `Config.colorful` 字段与手写的 TTY 判断逻辑。
 - 树形前缀、文件名与颜色统一写入同一输出流；`DirTree` 与 `print_path` 泛型化为 `W: Write`。
+- 项目许可证由 MIT 变更为 MIT + NO CLAUDE License (MITNC-1.0)。
 
 ### 移除
 
